@@ -1,0 +1,15 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#5c5c5c"> <!-- Ripple color: Orange -->
+    <item>
+        <layer-list>
+            <item android:top="2dp" android:bottom="2dp" android:left="5dp" android:right="5dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#5c5c5c"
+                        android:endColor="#919191"
+                        android:angle="45" />
+                    <corners android:radius="14dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

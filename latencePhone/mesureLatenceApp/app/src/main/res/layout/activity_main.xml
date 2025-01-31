@@ -1,0 +1,58 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/low_latency_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:text="Low Latency Feature"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/pro_feature_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/low_latency_text_view"
+        android:text="Pro Audio Feature"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/refresh_rate_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/pro_feature_text_view"
+        android:text="Refresh Rate"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/sendButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/refresh_rate_text_view"
+        android:text="Send OSC and Play"
+        android:textSize="18sp" />
+
+    <!-- Ensure the new TextViews are placed below the button -->
+    <TextView
+        android:id="@+id/magnitude_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/sendButton"
+        android:text="Magnitude: 0"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/detection_value_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/magnitude_text"
+        android:text="Detection Value: 0"
+        android:textSize="18sp"
+        android:layout_marginTop="8dp" />
+
+</RelativeLayout>

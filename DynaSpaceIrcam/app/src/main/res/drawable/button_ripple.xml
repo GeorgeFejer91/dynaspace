@@ -1,0 +1,19 @@
+<!-- res/drawable/button_ripple.xml -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#f8ffcc"> <!-- Ripple color: light neon green -->
+    <item>
+        <layer-list> <!-- Layer for multiple effects like outline and gradient -->
+
+
+            <!-- Gradient background layer -->
+            <item android:top="2dp" android:bottom="2dp" android:left="5dp" android:right="5dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#c5e060"
+                        android:endColor="#e2f797"
+                        android:angle="45" />
+                    <corners android:radius="14dp" /> <!-- Rounded corners to match outline -->
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>
