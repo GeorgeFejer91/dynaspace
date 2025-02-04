@@ -28,13 +28,11 @@ echantilon mesures
 latence phone 
 
 - code aruino ESP
-
 - code android studio 
-
 - mesure tableau (t son - vibration / t vibration reaction doigt [téléphone/carte son])
-
 - marquage audio 
 - patch max
+- schema de l'installation 
 
 logo
 
