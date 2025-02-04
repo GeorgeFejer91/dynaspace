@@ -24,6 +24,7 @@ biblio
 
 echantilon mesures
 - mesures faites sur utilisateurs avec plusieur telephone
+- code pour tracer des courbes
 
 latence phone 
 
