@@ -5,7 +5,7 @@ Cette application Android permet de mesurer les fluctuations du temps de réacti
 L’utilisateur reçoit des vibrations à intervalles variables et doit réagir le plus rapidement possible en effectuant une action définie (toucher l’écran). Pendant l’expérience, divers sons binauraux sont diffusés, permettant d’analyser l’influence des sons spatialisés sur la réactivité.
 
 ## modifier le code
-Pour mdifier le code ouvrir DynaSpaceIrcam dans l'IDE Android Studio 
+Pour modifier le code ouvrir DynaSpaceIrcam dans l'IDE Android Studio 
 
 ## Test & deploiment
 Pour essayer l'application ouvrir l'apk sur son téléphone Android.
