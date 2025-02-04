@@ -12,24 +12,29 @@ Pour essayer l'application ouvrir l'apk sur son téléphone Android.
 
 
 ## architecture 
+
 DynaSpaceIrcam
-|_  projet android studio pour l'application 
+- projet android studio pour l'application 
 
 apks 
-|_  deux apks celle du test de latence et l'application
+- deux apks celle du test de latence et l'application
 
 biblio 
-|_  pdf et schema pour ecrire sur le sujet
+- pdf et schema pour ecrire sur le sujet
 
 echantilon mesures
-|_  mesures faites sur utilisateurs avec plusieur telephone
+- mesures faites sur utilisateurs avec plusieur telephone
 
 latence phone 
-|_  code aruino ESP
-|_  code android studio 
-|_  mesure tableau (t son - vibration / t vibration reaction doigt [téléphone/carte son])
-|_  marquage audio 
-|_  patch max
+
+- code aruino ESP
+
+- code android studio 
+
+- mesure tableau (t son - vibration / t vibration reaction doigt [téléphone/carte son])
+
+- marquage audio 
+- patch max
 
 logo
 
